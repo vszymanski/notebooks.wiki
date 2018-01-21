@@ -1,4 +1,4 @@
-Welcome to the notebooks wiki
+Welcome to the notebooks wiki !
 
 Here are the jupyter notebooks written in the several languages : C, python, ... These notebooks mainly focuse on the following subjects :
 
